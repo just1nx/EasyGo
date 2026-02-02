@@ -7,24 +7,11 @@ Welcome to the official repository for NTU SC2006 / SC2002 Software Engineering 
   <img src="https://github.com/user-attachments/assets/49d90cd5-2e0d-4c6d-a3f2-e4c7a12c1061" width=700 />
 </p>
 
-<p align="center">
-    <a href="https://easygo.jtsy.dev">Self Hosted Live Demo</a>
-</p>
-
 **EasyGo** is a **smart transport and convenience planner** that helps users find the **most optimal route based on overall comfort over just speed**.  
 By integrating **real-time public transport, bus wait timings, carpark... data**, EasyGo computes a personalized **Convenience Score** that balances time, cost, walking distance, and live conditions.  
 Built with **Next.js + TypeScript**, with **scalability, modularity, and strong software engineering practices**  in mind.
 
 ---
-
-<details>
-<summary>🌐 Live Demo</summary>
-<br>
-
-**URL:** [https://easygo.jtsy.dev](https://easygo.jtsy.dev)  
-> The app is currently hosted online
-
-</details>
 
 <details>
 <summary>📄 Supporting Documents</summary>
@@ -68,9 +55,12 @@ Built with **Next.js + TypeScript**, with **scalability, modularity, and strong 
 Create a `.env.local` file in the root directory:
 
 ```bash
-NEXT_PUBLIC_ONEMAP_API_KEY=
-NEXT_PUBLIC_LTA_DATAMALL_KEY=
-NEXT_PUBLIC_NEA_WEATHER_URL=
+ONEMAP_EMAIL=
+ONEMAP_EMAIL_PASSWORD=
+NEXT_PUBLIC_BASE_URL=http://localhost:3000
+LTA_ACCESS_TOKEN=
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
 ```
 
 ---
