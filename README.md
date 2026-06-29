@@ -4,7 +4,7 @@ Welcome to the official repository for NTU SC2006 / SC2002 Software Engineering 
 
 
 <p align='center'>
-  <img src="https://github.com/just1nx/EasyGo/blob/main/EasyGo/public/EasyGo_Logo.png" width=700 />
+  <img src="https://github.com/just1nx/EasyGo/blob/main/EasyGo/public/EasyGo_Logo.png" width=500 />
 </p>
 
 **EasyGo** is a **smart transport and convenience planner** that helps users find the **most optimal route based on overall comfort over just speed**.  
